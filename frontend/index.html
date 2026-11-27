@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d19">
+  <meta name="description" content="HireSense AI — AI-assisted recruitment and resume intelligence workspace.">
+  <title>HireSense AI | Talent Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css?v=3.1">
+</head>
+<body>
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="HireSense AI home"><span class="brand-mark">H</span><span>HireSense<span class="brand-accent">AI</span></span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#platform">Platform</a><a href="#how-it-works">How it works</a><a href="#opportunities">Opportunities</a>
+    </nav>
+    <a class="button button-quiet header-cta" href="#auth">Sign in <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="app-main">
+    <section class="hero-section">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-pulse"></span> TALENT INTELLIGENCE PLATFORM</div>
+        <h1>Hiring decisions,<br><span>with better insight.</span></h1>
+        <p class="hero-description">Bring resumes, opportunities and hiring workflows into one intelligent workspace. Clear insights for candidates. Better visibility for recruiters.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#auth">Explore your workspace <span aria-hidden="true">→</span></a><a class="button button-outline" href="#platform">Discover the platform</a></div>
+        <div class="hero-proof"><span><i>✓</i> Explainable resume insights</span><span><i>✓</i> Skills-first matching</span><span><i>✓</i> Human-led decisions</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Illustrative HireSense AI analytics preview">
+        <div class="visual-glow"></div>
+        <div class="preview-window">
+          <div class="preview-top"><div class="window-dots"><b></b><b></b><b></b></div><span>HIRESENSE / INSIGHTS</span><span class="preview-live"><i></i> PREVIEW</span></div>
+          <div class="preview-heading"><div><span class="muted-label">CANDIDATE OVERVIEW</span><h3>Profile intelligence</h3></div><span class="avatar-chip">MH</span></div>
+          <div class="preview-score-row"><div class="preview-score"><strong>86</strong><span>Match score</span></div><div class="preview-score-copy"><b>Strong skills alignment</b><p>Relevant experience and skills detected for this sample role.</p><span class="mini-progress"><i style="width:86%"></i></span></div></div>
+          <div class="preview-skills"><div><span>Python</span><b>Matched</b></div><div><span>SQL</span><b>Matched</b></div><div><span>Machine Learning</span><b>Matched</b></div><div class="skill-gap"><span>Cloud deployment</span><b>To improve</b></div></div>
+          <div class="preview-footnote">Illustrative preview only · not a real candidate score</div>
+        </div>
+        <div class="floating-note"><span class="floating-icon">✦</span><div><b>AI-assisted insights</b><small>Human review stays in control</small></div></div>
+      </div>
+    </section>
+
+    <section id="platform" class="content-section platform-section">
+      <div class="section-heading"><div><div class="eyebrow">ONE CONNECTED WORKSPACE</div><h2>Designed for both sides<br>of the hiring journey.</h2></div><p>Candidate experience and recruiter workflows, connected through transparent resume and job insights.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-symbol symbol-blue">◎</span><span class="feature-index">01 / CANDIDATES</span><h3>Resume intelligence</h3><p>Extract skills, review resume quality and understand where a profile can improve.</p></article>
+        <article class="feature-card"><span class="feature-symbol symbol-cyan">⌕</span><span class="feature-index">02 / DISCOVERY</span><h3>Relevant opportunities</h3><p>Explore roles and compare your resume with the skills and requirements they describe.</p></article>
+        <article class="feature-card"><span class="feature-symbol symbol-violet">↗</span><span class="feature-index">03 / RECRUITERS</span><h3>Hiring visibility</h3><p>Publish roles and keep job information together in a focused recruiter workspace.</p></article>
+        <article class="feature-card"><span class="feature-symbol symbol-amber">✧</span><span class="feature-index">04 / PREPARATION</span><h3>Interview readiness</h3><p>Generate role-related practice questions from a job’s title and required skills.</p></article>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="content-section process-section">
+      <div class="eyebrow">A CLEARER WORKFLOW</div><h2>From profile to opportunity.</h2>
+      <div class="process-grid"><div class="process-step"><span>01</span><div><b>Create a profile</b><p>Sign in as a candidate or recruiter.</p></div></div><div class="process-step"><span>02</span><div><b>Add useful information</b><p>Upload a resume or publish a role with clear requirements.</p></div></div><div class="process-step"><span>03</span><div><b>Review the insights</b><p>Use resume analysis and job matching as decision support.</p></div></div></div>
+    </section>
+
+    <section id="opportunities" class="content-section opportunity-section">
+      <div class="section-heading"><div><div class="eyebrow">OPEN OPPORTUNITIES</div><h2>Explore roles posted<br>on HireSense.</h2></div><p>Browse the latest active jobs published by recruiters on this platform.</p></div>
+      <div id="job-list" class="public-job-grid"><div class="loading-card">Loading active opportunities…</div></div>
+    </section>
+
+    <section id="auth" class="auth-section content-section">
+      <div class="auth-intro"><div class="eyebrow">START WITH HIRESENSE</div><h2>Your next step<br>starts here.</h2><p>Access a workspace built around clearer profiles, relevant opportunities and thoughtful hiring decisions.</p><div class="auth-assurance"><span>◈</span><div><b>One account, role-based workspace</b><small>Candidate and recruiter experiences are separated by account permissions.</small></div></div></div>
+      <div class="auth-card">
+        <div class="auth-card-top"><div><span class="muted-label">WELCOME TO HIRESENSE</span><h3>Access your account</h3></div><span class="auth-lock">⌑</span></div>
+        <div class="auth-tabs"><button class="auth-tab active" type="button" data-tab="register">Create account</button><button class="auth-tab" type="button" data-tab="login">Sign in</button></div>
+        <form id="auth-form" novalidate>
+          <div id="name-field" class="form-field"><label for="auth-name">Full name</label><input id="auth-name" name="name" autocomplete="name" placeholder="Your full name" required></div>
+          <div class="form-field"><label for="auth-email">Email address</label><input id="auth-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+          <div class="form-field"><label for="auth-password">Password</label><input id="auth-password" name="password" type="password" minlength="8" autocomplete="current-password" placeholder="At least 8 characters" required></div>
+          <div id="role-field" class="form-field"><label for="auth-role">I am joining as</label><select id="auth-role" name="role"><option value="candidate">Candidate</option><option value="recruiter">Recruiter</option></select></div>
+          <button class="button button-primary button-block" type="submit" id="auth-submit">Create account <span aria-hidden="true">→</span></button>
+          <div class="auth-forgot-row" id="forgot-row"><button type="button" class="text-link" id="show-forgot">Forgot password?</button></div>
+          <p id="auth-message" class="form-message" aria-live="polite"></p>
+        </form>
+        <form id="forgot-form" class="recovery-panel" hidden>
+          <h4>Recover your account</h4><p>Enter your registered email. We’ll send a secure password reset link.</p>
+          <div class="form-field"><label for="forgot-email">Email address</label><input id="forgot-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+          <button class="button button-primary button-block" type="submit">Send reset link</button>
+          <p id="forgot-message" class="form-message" aria-live="polite"></p>
+          <button type="button" class="text-link" id="back-to-login">Back to sign in</button>
+        </form>
+        <form id="reset-form" class="recovery-panel" hidden>
+          <h4>Choose a new password</h4><p>Your reset link is valid for 30 minutes and can only be used once.</p>
+          <div class="form-field"><label for="reset-password">New password</label><input id="reset-password" name="new_password" type="password" minlength="10" maxlength="128" required autocomplete="new-password" placeholder="At least 10 characters"></div>
+          <div class="form-field"><label for="reset-confirm">Confirm new password</label><input id="reset-confirm" type="password" minlength="10" maxlength="128" required autocomplete="new-password" placeholder="Enter it again"></div>
+          <button class="button button-primary button-block" type="submit">Update password</button>
+          <p id="reset-message" class="form-message" aria-live="polite"></p>
+        </form>
+        <p class="auth-legal">By continuing, you agree to use candidate and hiring insights responsibly. AI outputs are decision support, not hiring decisions.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="/"><span class="brand-mark">H</span><span>HireSense<span class="brand-accent">AI</span></span></a><p>AI-assisted hiring. Human-led decisions.</p><span>© HireSense AI</span></footer>
+  <script src="/static/js/app.js?v=3.1" defer></script>
+</body>
+</html>
