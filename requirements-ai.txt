@@ -1,0 +1,2 @@
+# Optional contextual semantic matching; first use downloads the model weights.
+sentence-transformers==4.1.0
